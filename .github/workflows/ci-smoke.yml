@@ -1,0 +1,15 @@
+name: Python SDK Smoke Check
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile & Import SDK
+        run: |
+          python3 -B -m py_compile src/aether_compute/__init__.py src/aether_compute/client.py examples/quickstart.py
+          PYTHONPATH=src python3 -B -c "import aether_compute; print('SDK version OK')"

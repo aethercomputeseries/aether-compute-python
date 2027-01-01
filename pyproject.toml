@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aether-compute"
+version = "1.0.0"
+description = "Zero-dependency Python 3.9+ SDK for AETHER COMPUTE batch verification, scientific workloads, and OpenAI-compatible AI APIs with SHA-256 SLA receipts."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+  {name = "AETHER COMPUTE a series of AETHER Enterprises, LLC", email = "support@aethercomputeseries.com"}
+]
+keywords = [
+  "aether-compute",
+  "openai-compatible",
+  "batch-inference",
+  "verilog-lint",
+  "zero-knowledge",
+  "vcf-genomics",
+  "ndvi-geospatial",
+  "sla-receipt"
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Typing :: Typed"
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://www.aethercomputeseries.com"
+Documentation = "https://www.aethercomputeseries.com/docs/"
+Pricing = "https://www.aethercomputeseries.com/pricing/"
+Security = "https://www.aethercomputeseries.com/security/"
+Repository = "https://github.com/aethercomputeseries/aether-compute-python"
+Issues = "https://github.com/aethercomputeseries/aether-compute-python/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
